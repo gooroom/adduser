@@ -1,413 +1,393 @@
-# Portuguese translation for adduser's messages
-# Copyright (C) 2007 the adduser's copyright holder
+# Translation of adduser program into Portuguese
+# Copyright: 1994 Debian Association, Inc.
+#            1995 Ian A. Murdock <imurdock@debian.org>
+#            1995 Ted Hajek <tedhajek@boombox.micro.umn.edu>
+#            1997-1999 Guy Maor <maor@debian.org>
+#            2000-2004 Roland Bauerschmidt <rb@debian.org>
+#            2004-2025 Marc Haber <mh+debian-packages@zugschlus.de>
+#            2005-2009 Jörg Hoh <joerg@joerghoh.de>
+#            2006-2011 Stephen Gran <sgran@debian.org>
+#            2016-2017 Afif Elghraoui <afif@debian.org>
+#            2016 Dr. Helge Kreutzmann <debian@helgefjell.de>
+#            2016 Nis Martensen <nis.martensen@web.de>
+#            2021-2022 Jason Franklin <jason@oneway.dev>
+#            2022 Matt Barry <matt@hazelmollusk.org>
+#            2023 Guillem Jover <guillem@debian.org>
+# License: GPL-2+
 # This file is distributed under the same license as the adduser package.
+# Copyright Translations:
+#     2007 Ricardo Silva <ardoric@gmail.com>, 2007.
+#     2010-2025 Américo Monteiro <a_monteiro@gmx.com>
 #
-# Ricardo Silva <ardoric@gmail.com>, 2007.
-# Américo Monteiro <a_monteiro@netcabo.pt>, 2010 - 2023.
 msgid ""
 msgstr ""
-"Project-Id-Version: adduser 3.130\n"
+"Project-Id-Version: adduser 3.145\n"
 "Report-Msgid-Bugs-To: adduser@packages.debian.org\n"
-"POT-Creation-Date: 2023-06-09 12:08+0200\n"
-"PO-Revision-Date: 2023-01-07 19:27+0000\n"
+"POT-Creation-Date: 2025-03-20 13:17+0100\n"
+"PO-Revision-Date: 2025-03-07 20:06+0000\n"
 "Last-Translator: Américo Monteiro <a_monteiro@gmx.com>\n"
 "Language-Team: Portuguese <>\n"
 "Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 20.12.0\n"
+"X-Generator: Lokalize 22.12.3\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../adduser:190
+#: adduser:228
 msgid "Only root may add a user or group to the system."
 msgstr ""
 "Apenas o utilizador root pode adicionar um grupo ou um utilizador ao sistema."
 
-#: ../adduser:227 ../deluser:176
+#: adduser:265 deluser:199
+msgid "No options allowed after names."
+msgstr "Não são permitidas opções depois dos nomes."
+
+#: adduser:274 deluser:207
 msgid "Only one or two names allowed."
 msgstr "Apenas são permitidos um ou dois nomes."
 
-#: ../adduser:234
+#: adduser:281
 msgid "Specify only one name in this mode."
 msgstr "Especifique apenas um nome neste modo."
 
-#: ../adduser:238
+#: adduser:285
 msgid "addgroup with two arguments is an unspecified operation."
 msgstr "addgroup com dois argumentos é uma operação não especificada."
 
-#: ../adduser:263
+#: adduser:317
 msgid "The --group, --ingroup, and --gid options are mutually exclusive."
 msgstr "As opções --group, --ingroup e --gid são mutuamente exclusivas."
 
-#: ../adduser:269
+#: adduser:400
 msgid "The home dir must be an absolute path."
 msgstr "O directório home tem de ser um caminho absoluto."
 
-#: ../adduser:275
-#, fuzzy, perl-format
-#| msgid "Warning: The home dir %s you specified already exists."
-msgid "The home dir %s you specified already exists.\n"
-msgstr "Aviso: O directório home %s que especificou já existe."
-
-#: ../adduser:278
-#, fuzzy, perl-format
-#| msgid "Warning: The home dir %s you specified can't be accessed: %s"
-msgid "The home dir %s you specified can't be accessed: %s\n"
-msgstr "Aviso: O directório home %s que especificou não pode ser acedido: %s"
-
-#: ../adduser:347
-#, perl-format
-msgid "The group `%s' already exists as a system group. Exiting."
-msgstr "O grupo `%s' já existe como um grupo de sistema. A terminar."
-
-#: ../adduser:352
-#, perl-format
-msgid "The group `%s' already exists and is not a system group. Exiting."
-msgstr "O grupo `%s' já existe e não é um grupo de sistema. Saindo."
-
-#: ../adduser:357
+#: adduser:442
 #, perl-format
 msgid "The group `%s' already exists, but has a different GID. Exiting."
 msgstr "O grupo `%s' já existe, mas tem um GID diferente. A terminar."
 
-#: ../adduser:362 ../adduser:399
+#: adduser:448
+#, perl-format
+msgid "The group `%s' already exists as a system group."
+msgstr "O grupo `%s' já existe como um grupo de sistema."
+
+#: adduser:451
+#, perl-format
+msgid "The group `%s' already exists and is not a system group. Exiting."
+msgstr "O grupo `%s' já existe e não é um grupo de sistema. Saindo."
+
+#: adduser:456 adduser:496
 #, perl-format
 msgid "The GID `%s' is already in use."
 msgstr "O GID `%s' já está a ser usado."
 
-#: ../adduser:373
-#, fuzzy, perl-format
-#| msgid ""
-#| "No GID is available in the range %d-%d (FIRST_SYS_GID - LAST_SYS_GID).\n"
+#: adduser:467
+#, perl-format
 msgid "No GID is available in the range %d-%d (FIRST_SYS_GID - LAST_SYS_GID)."
 msgstr ""
-"Não há nenhum GID disponível no intervalo %d-%d (PRIMEIRO_GID_SISTEMA - "
-"ULTIMO_GID_SISTEMA).\n"
+"Não há nenhum GID disponível no intervalo %d-%d (FIRST_SYS_GID - "
+"LAST_SYS_GID)."
 
-#: ../adduser:375 ../adduser:418
+#: adduser:469 adduser:515
 #, perl-format
 msgid "The group `%s' was not created."
 msgstr "O grupo `%s' não foi criado."
 
-#: ../adduser:381 ../adduser:423
+#: adduser:475 adduser:520
 #, perl-format
 msgid "Adding group `%s' (GID %d) ..."
 msgstr "A adicionar o grupo `%s' (GID %d) ..."
 
-#: ../adduser:395 ../adduser:1081
+#: adduser:492 adduser:1229
 #, perl-format
 msgid "The group `%s' already exists."
 msgstr "O grupo `%s' já existe."
 
-#: ../adduser:416
+#: adduser:513
 #, perl-format
 msgid "No GID is available in the range %d-%d (FIRST_GID - LAST_GID)."
 msgstr ""
 "Não há nenhum GID disponível no intervalo %d-%d (PRIMEIRO_GID - ULTIMO_GID)."
 
-#: ../adduser:437 ../deluser:266
+#: adduser:537 deluser:288
 #, perl-format
 msgid "The user `%s' does not exist."
 msgstr "O utilizador `%s' não existe."
 
-#: ../adduser:441 ../adduser:857 ../adduser:1091 ../deluser:408 ../deluser:411
+#: adduser:541 adduser:1006 adduser:1239 deluser:448 deluser:451
 #, perl-format
 msgid "The group `%s' does not exist."
 msgstr "O grupo `%s' não existe."
 
-#: ../adduser:446 ../adduser:861
+#: adduser:546 adduser:1010
 #, perl-format
 msgid "The user `%s' is already a member of `%s'."
 msgstr "O utilizador `%s' já é um membro de `%s'."
 
-#: ../adduser:450 ../adduser:867
+#: adduser:550 adduser:1016
 #, perl-format
 msgid "Adding user `%s' to group `%s' ..."
 msgstr "A adicionar o utilizador `%s' ao grupo `%s' ..."
 
-#: ../adduser:469
-#, fuzzy, perl-format
-#| msgid "The system user `%s' already exists. Exiting."
-msgid "The system user `%s' already exists. Exiting.\n"
-msgstr "O utilizador de sistema `%s' já existe. A terminar"
-
-#: ../adduser:472
+#: adduser:568
 #, perl-format
 msgid "The user `%s' already exists, but is not a system user. Exiting."
 msgstr ""
 "O utilizador `%s' já existe, mas não é um utilizador de sistema. A terminar."
 
-#: ../adduser:476
+#: adduser:572
 #, perl-format
 msgid "The user `%s' already exists with a different UID. Exiting."
 msgstr "O utilizador `%s' já existe com um UID diferente. A terminar."
 
-#: ../adduser:490
-#, fuzzy, perl-format
-#| msgid ""
-#| "No UID/GID pair is available in the range %d-%d (FIRST_SYS_UID - "
-#| "LAST_SYS_UID).\n"
+#: adduser:576
+#, perl-format
+msgid "The system user `%s' already exists. Exiting.\n"
+msgstr "O utilizador de sistema `%s' já existe. A terminar.\n"
+
+#: adduser:590
+#, perl-format
 msgid ""
 "No UID/GID pair is available in the range %d-%d (FIRST_SYS_UID - "
 "LAST_SYS_UID)."
 msgstr ""
-"Nenhum par UID/GID disponível no intervalo %d-%d (PRIMEIRO_UID_SISTEMA - "
-"ULTIMO_UID_SISTEMA).\n"
+"Nenhum par UID/GID disponível no intervalo %d-%d (FIRST_SYS_UID - "
+"LAST_SYS_UID)."
 
-#: ../adduser:493 ../adduser:509 ../adduser:591 ../adduser:705 ../adduser:711
+#: adduser:593 adduser:609 adduser:709 adduser:823 adduser:829
 #, perl-format
 msgid "The user `%s' was not created."
 msgstr "O utilizador `%s' não foi criado."
 
-#: ../adduser:506
-#, fuzzy, perl-format
-#| msgid ""
-#| "No UID is available in the range %d-%d (FIRST_SYS_UID - LAST_SYS_UID).\n"
+#: adduser:606
+#, perl-format
 msgid "No UID is available in the range %d-%d (FIRST_SYS_UID - LAST_SYS_UID)."
 msgstr ""
-"Nenhum UID disponível no intervalo %d-%d (PRIMEIRO_UID_SISTEMA - "
-"ULTIMO_UID_SISTEMA).\n"
+"Nenhum UID disponível no intervalo %d-%d (FIRST_SYS_UID - LAST_SYS_UID)."
 
-#: ../adduser:517 ../adduser:529
-msgid "Internal error"
-msgstr "Erro interno"
+#: adduser:617
+msgid "Neither ingroup option nor gid given."
+msgstr "Não foi dada opção ingroup nem gid."
 
-#: ../adduser:533
+#: adduser:629
+msgid "Neither ingroup option nor gid given and make_group_also unset."
+msgstr ""
+"Não foi dada opção ingroup nem gid, e make_group_also não está definido."
+
+#: adduser:633
 #, perl-format
 msgid "Adding system user `%s' (UID %d) ..."
 msgstr "A adicionar o utilizador de sistema `%s' (UID %d) ..."
 
-#: ../adduser:537
+#: adduser:637
 #, perl-format
 msgid "Adding new group `%s' (GID %d) ..."
 msgstr "A adicionar o novo grupo `%s' (GID %d) ..."
 
-#: ../adduser:543
+#: adduser:648 adduser:894
+#, perl-format
+msgid "The home dir %s you specified already exists.\n"
+msgstr "O directório home %s que especificou já existe.\n"
+
+#: adduser:651 adduser:897
+#, perl-format
+msgid "The home dir %s you specified can't be accessed: %s\n"
+msgstr "O directório home %s que especificou não pode ser acedido: %s\n"
+
+#: adduser:655
 #, perl-format
 msgid "Adding new user `%s' (UID %d) with group `%s' ..."
 msgstr "A adicionar o novo utilizador `%s' (UID %d) com grupo `%s' ..."
 
-#: ../adduser:590
+#: adduser:708
 msgid ""
 "USERS_GID and USERS_GROUP both given in configuration. This is an error."
 msgstr "Ambos USERS_GID e USERS_GROUP dados na configuração. Isto é um erro."
 
-#: ../adduser:681
+#: adduser:799
 #, perl-format
 msgid "Adding user `%s' ..."
 msgstr "A adicionar o utilizador `%s' ..."
 
-#: ../adduser:704
-#, fuzzy, perl-format
-#| msgid ""
-#| "No UID/GID pair is available in the range %d-%d (FIRST_UID - LAST_UID).\n"
+#: adduser:822
+#, perl-format
 msgid "No UID/GID pair is available in the range %d-%d (FIRST_UID - LAST_UID)."
 msgstr ""
-"Nenhum par UID/GID disponível no intervalo %d-%d (PRIMEIRO_UID - "
-"ULTIMO_UID).\n"
+"Nenhum par UID/GID disponível no intervalo %d-%d (FIRST_UID - LAST_UID)."
 
-#: ../adduser:710
-#, fuzzy
-#| msgid ""
-#| "USERGROUPS=no, USER_GID=-1 and USERS_GROUP empty. A user needs a primary "
-#| "group!\n"
+#: adduser:828
 msgid ""
 "USERGROUPS=no, USER_GID=-1 and USERS_GROUP empty. A user needs a primary "
 "group!"
 msgstr ""
 "USERGROUPS=no, USER_GID=-1 e USERS_GROUP vazio. Um utilizador precisa dum "
-"grupo primário!\n"
+"grupo primário!"
 
-#: ../adduser:750
+#: adduser:868
 msgid "Internal error interpreting parameter combination"
 msgstr "Erro interno ao interpretar combinação de parâmetros"
 
-#: ../adduser:760
+#: adduser:879
 #, perl-format
 msgid "Adding new group `%s' (%d) ..."
 msgstr "A adicionar o novo grupo `%s' (%d) ..."
 
-#: ../adduser:763
+#: adduser:882
 #, perl-format
 msgid "Adding new group `%s' (new group ID) ..."
 msgstr "A adicionar o novo grupo `%s' (ID do novo grupo) ..."
 
-#: ../adduser:766
+#: adduser:885
 #, perl-format
 msgid "new group '%s' created with GID %d"
-msgstr ""
+msgstr "novo grupo '%s' criado com o GID %d"
 
-#: ../adduser:773
+#: adduser:904
 #, perl-format
 msgid "Adding new user `%s' (%d) with group `%s (%d)' ..."
 msgstr "A adicionar o novo utilizador `%s' (%d) com grupo `%s (%d)' ..."
 
-#. hm, error, should we break now?
-#: ../adduser:802
+#: adduser:941
 msgid "Permission denied"
 msgstr "Permissão negada"
 
-#: ../adduser:803
+#: adduser:943
 msgid "invalid combination of options"
 msgstr "combinação inválida de opções"
 
-#: ../adduser:804
+#: adduser:945
 msgid "unexpected failure, nothing done"
 msgstr "erro inesperado, nada feito"
 
-#: ../adduser:805
+#: adduser:947
 msgid "unexpected failure, passwd file missing"
 msgstr "falha inesperada, ficheiro passwd em falta"
 
-#: ../adduser:806
+#: adduser:949
 msgid "passwd file busy, try again"
 msgstr "ficheiro passwd ocupado, tente de novo"
 
-#: ../adduser:807
+#: adduser:951
 msgid "invalid argument to option"
 msgstr "argumento inválido para a opção"
 
-#: ../adduser:813
+#: adduser:953
+msgid "wrong password given or password retyped incorrectly"
+msgstr "foi dada palavra passe errada ou foi rescrita incorretamente"
+
+#: adduser:955
+#, perl-format
+msgid "unexpected return code %s given from passwd"
+msgstr "foi dado um código de retorno inesperado %s do passwd"
+
+#: adduser:962
 msgid "Try again? [y/N] "
 msgstr "Tentar de novo? [y/N] "
 
-#: ../adduser:839
+#: adduser:988
 msgid "Is the information correct? [Y/n] "
 msgstr "Esta informação é correcta? [Y/n] "
 
-#: ../adduser:853
+#: adduser:1002
 #, perl-format
 msgid "Adding new user `%s' to supplemental / extra groups `%s' ..."
 msgstr ""
 "A adicionar o novo utilizador `%s' aos grupos suplementares / extra `%s' ..."
 
-#: ../adduser:877
+#: adduser:1026
 #, perl-format
 msgid "Setting quota for user `%s' to values of user `%s' ..."
 msgstr ""
 "A definir quota para o utilizador `%s' com os valores do utilizador `%s' ..."
 
-#: ../adduser:915
+#: adduser:1064
 #, perl-format
 msgid "Not creating `%s'."
 msgstr "A não criar `%s'."
 
-#: ../adduser:917
+#: adduser:1066
 #, perl-format
-msgid "Not creating home directory `%s'."
-msgstr "A não criar o directório home `%s'."
+msgid "Not creating home directory `%s' as requested."
+msgstr "A não criar o directório home `%s' como pedido."
 
-#: ../adduser:919
+#: adduser:1069
 #, perl-format
 msgid "The home directory `%s' already exists.  Not touching this directory."
 msgstr "O directório home `%s' já existe. A não tocar neste directório."
 
-#: ../adduser:925
-#, fuzzy, perl-format
-#| msgid ""
-#| "Warning: The home directory `%s' does not belong to the user you are "
-#| "currently creating.\n"
+#: adduser:1075
+#, perl-format
 msgid ""
 "Warning: The home directory `%s' does not belong to the user you are "
 "currently creating."
 msgstr ""
 "Aviso: O directório home '%s' não pertence ao utilizador que está "
-"actualmente a criar.\n"
+"actualmente a criar."
 
-#: ../adduser:928
+#: adduser:1079
 #, perl-format
 msgid "Creating home directory `%s' ..."
 msgstr "A criar directório home `%s' ..."
 
-#: ../adduser:931
+#: adduser:1082
 #, perl-format
 msgid "Couldn't create home directory `%s': %s."
 msgstr "Não se conseguiu criar o directório home `%s': %s."
 
-#: ../adduser:945
+#: adduser:1096
 #, perl-format
 msgid "Copying files from `%s' ..."
 msgstr "A copiar ficheiros de `%s' ..."
 
-#: ../adduser:948
+#: adduser:1099
 #, perl-format
 msgid "fork for `find' failed: %s"
 msgstr "fork para `find' falhou: %s"
 
-#: ../adduser:1065
+#: adduser:1211
 #, perl-format
 msgid "The user `%s' already exists, and is not a system user."
 msgstr "O utilizador `%s' já existe, e não é um utilizador de sistema."
 
-#: ../adduser:1068
+#: adduser:1220
 #, perl-format
 msgid "The user `%s' already exists."
 msgstr "O utilizador `%s' já existe."
 
-#: ../adduser:1073
-#, perl-format
-msgid "The UID %d is already in use."
-msgstr "O UID %d já está a ser usado."
-
-#: ../adduser:1085
+#: adduser:1233
 #, perl-format
 msgid "The GID %d is already in use."
 msgstr "O GID %d já está a ser usado."
 
-#: ../adduser:1095
+#: adduser:1243
 #, perl-format
-msgid "The GID %d does not exist."
-msgstr "O GID %d não existe."
+msgid "No group with GID %d found."
+msgstr "Nenhum grupo com o GID %d encontrado."
 
-#: ../adduser:1162
-#, fuzzy, perl-format
-#| msgid ""
-#| "Cannot deal with %s.\n"
-#| "It is not a dir, file, or symlink.\n"
+#: adduser:1312
+#, perl-format
 msgid "%s/%s is neither a dir, file, nor a symlink."
-msgstr ""
-"Não é possível lidar com %s.\n"
-"Não é um directório, ficheiro ou link simbólico.\n"
+msgstr "%s/%s não é um directório, ficheiro, nem um link simbólico."
 
-#. this check cannot be turned off
-#: ../adduser:1196
-#, fuzzy
-#| msgid ""
-#| "To avoid ambiguity with numerical UIDs, usernames which\n"
-#| "            consist of only digits are not allowed.\n"
+#: adduser:1345
 msgid ""
 "To avoid ambiguity with numerical UIDs, usernames which\n"
-"            consist of only digits are not allowed."
+"            resemble numbers or negative numbers are not allowed."
 msgstr ""
-"Para evitar ambiguidade com os UIDs numéricos, os nomes de utilizador que\n"
-"            consistem de apenas dígitos não são permitidos.\n"
+"Para evitar ambiguidade com UIDs numéricos, os nomes de utilizador que\n"
+"            se parecem com números ou números negativos não são permitidos."
 
-#. this check cannot be turned off
-#: ../adduser:1203
-#, fuzzy
-#| msgid ""
-#| "Usernames must be no more than 32 bytes in length;\n"
-#| "            note that if you are using Unicode characters, the character\n"
-#| "            limit will be less than 32.\n"
-msgid ""
-"Usernames must be no more than 32 bytes in length;\n"
-"            note that if you are using Unicode characters, the character\n"
-"            limit will be less than 32."
-msgstr ""
-"Nomes de utilizador não podem ter mais de 32 bytes de comprimento;\n"
-"            note que se estiver a usar caracteres Unicode, o limite de\n"
-"            caracteres será menor que 32.\n"
+#: adduser:1353
+msgid "Usernames must not be a single or a double period."
+msgstr "Nomes de utilizador não podem ser um ponto ou ponto duplo."
 
-#. this check cannot be turned off
-#: ../adduser:1211
-#, fuzzy
-#| msgid ""
-#| "To avoid problems, the username must not start with a\n"
-#| "            dash, plus sign, or tilde, and it must not contain any of "
-#| "the\n"
-#| "            following: colon, comma, slash, or any whitespace characters\n"
-#| "            including spaces, tabs, and newlines.\n"
+#: adduser:1360
+msgid "Usernames must be no more than 32 bytes in length."
+msgstr "Nomes de utilizador não podem ter mais de 32 bytes de comprimento."
+
+#: adduser:1367
 msgid ""
 "To avoid problems, the username must not start with a\n"
 "            dash, plus sign, or tilde, and it must not contain any of the\n"
@@ -418,21 +398,9 @@ msgstr ""
 "            traço, sinal mais, ou til, e não pode conter nenhum dos\n"
 "            seguintes: dois-pontos, vírgula, barra, ou caracteres de "
 "espaços\n"
-"            em branco incluindo espaços, tabs, e novas linhas.\n"
+"            em branco incluindo espaços, tabs, e novas linhas."
 
-#: ../adduser:1221
-#, fuzzy
-#| msgid ""
-#| "To avoid problems, the username should consist only of\n"
-#| "            letters, digits, underscores, periods, at signs and dashes, "
-#| "and\n"
-#| "            not start with a dash (as defined by IEEE Std 1003.1-2001). "
-#| "For\n"
-#| "            compatibility with Samba machine accounts, $ is also "
-#| "supported\n"
-#| "            at the end of the username.  (Use the `--allow-all-names' "
-#| "option\n"
-#| "            to bypass this restriction.)\n"
+#: adduser:1382
 msgid ""
 "To avoid problems, the username should consist only of\n"
 "            letters, digits, underscores, periods, at signs and dashes, and\n"
@@ -447,20 +415,14 @@ msgstr ""
 "            começar por um traço (como definido pelo IEEE Std 1003.1-2001).\n"
 "            Para compatibilidade com contas de máquinas Samba, o $ também\n"
 "            é suportado no fim do nome de utilizador. (Use a opção\n"
-"            `--allow-all-names' para contornar esta restrição.)\n"
+"            `--allow-all-names' para contornar esta restrição.)"
 
-#: ../adduser:1231
+#: adduser:1392
 msgid "Allowing use of questionable username."
 msgstr "A permitir o uso dum nome de utilizador questionável."
 
-#: ../adduser:1233
-#, fuzzy, perl-format
-#| msgid ""
-#| "Please enter a username matching the regular expression\n"
-#| "            configured via the %s configuration variable.  Use the\n"
-#| "            `--allow-bad-names' option to relax this check or "
-#| "reconfigure\n"
-#| "            %s in configuration.\n"
+#: adduser:1394
+#, perl-format
 msgid ""
 "Please enter a username matching the regular expression\n"
 "            configured via the %s configuration variable.  Use the\n"
@@ -472,50 +434,44 @@ msgstr ""
 "            definida via variável de configuração %s. Use a opção\n"
 "            `--allow-bad-names' para relaxar esta verificação ou "
 "reconfigure\n"
-"            %s na configuração.\n"
+"            %s na configuração."
 
-#: ../adduser:1254
-#, fuzzy, perl-format
-#| msgid "Selecting UID from range %d to %d ..."
+#: adduser:1423
+#, perl-format
 msgid "Selecting UID from range %d to %d ...\n"
-msgstr "A seleccionar um UID no intervalo %d a %d ..."
+msgstr "A seleccionar um UID no intervalo %d a %d ...\n"
 
-#: ../adduser:1277
+#: adduser:1446
 #, perl-format
 msgid "Selecting GID from range %d to %d ..."
 msgstr "A seleccionar um GID no intervalo %d a %d ..."
 
-#: ../adduser:1301
+#: adduser:1470
 #, perl-format
 msgid "Selecting UID/GID from range %d to %d ..."
 msgstr "A seleccionar um UID/GID no intervalo %d a %d ..."
 
-#: ../adduser:1342
+#: adduser:1512
 #, perl-format
 msgid "Removing directory `%s' ..."
 msgstr "A remover o directório `%s' ..."
 
-#: ../adduser:1346 ../deluser:393
+#: adduser:1516 deluser:433
 #, perl-format
 msgid "Removing user `%s' ..."
 msgstr "A remover o utilizador `%s' ..."
 
-#. groupdel will error out if there are users left that
-#. have $group as primary group. We are not checking this
-#. ourself since this would mean enumerating all users.
-#: ../adduser:1350 ../deluser:435
+#: adduser:1520 deluser:475
 #, perl-format
 msgid "Removing group `%s' ..."
 msgstr "A remover o grupo `%s' ..."
 
-#. Translators: the variable %s is INT, QUIT, or HUP.
-#. Please do not insert a space character between SIG and %s.
-#: ../adduser:1360
+#: adduser:1530
 #, perl-format
 msgid "Caught a SIG%s."
 msgstr "Apanhado um SIG%s."
 
-#: ../adduser:1366
+#: adduser:1536
 #, perl-format
 msgid ""
 "adduser version %s\n"
@@ -524,7 +480,7 @@ msgstr ""
 "adduser versão %s\n"
 "\n"
 
-#: ../adduser:1367
+#: adduser:1537
 msgid ""
 "Adds a user or group to the system.\n"
 "\n"
@@ -538,7 +494,7 @@ msgstr ""
 "/usr/share/doc/adduser/copyright.\n"
 "\n"
 
-#: ../adduser:1373 ../deluser:495
+#: adduser:1543 deluser:535
 msgid ""
 "This program is free software; you can redistribute it and/or modify\n"
 "it under the terms of the GNU General Public License as published by\n"
@@ -560,7 +516,7 @@ msgstr ""
 "ADEQUAÇÃO A UM DETERMINADO PROPÓSITO. Para mais detalhes, veja a\n"
 "GNU General Public License em /usr/share/common-licenses/GPL.\n"
 
-#: ../adduser:1387
+#: adduser:1557
 msgid ""
 "adduser [--uid id] [--firstuid id] [--lastuid id]\n"
 "        [--gid id] [--firstgid id] [--lastgid id] [--ingroup group]\n"
@@ -570,7 +526,7 @@ msgid ""
 "        [--disabled-password] [--disabled-login]\n"
 "        [--conf file] [--quiet] [--verbose] [--debug]\n"
 "        user\n"
-"    Add a normal user\n"
+"    Add a regular user\n"
 "\n"
 "adduser --system\n"
 "        [--uid id] [--group] [--ingroup group] [--gid id]\n"
@@ -599,19 +555,18 @@ msgid ""
 "   Add an existing user to an existing group\n"
 msgstr ""
 "adduser [--uid id] [--firstuid id] [--lastuid id]\n"
-"        [--gid id] [--firstgid id] [--lastgid id] [--ingroup grupo]\n"
+"        [--gid id] [--firstgid id] [--lastgid id] [--ingroup group]\n"
 "        [--add-extra-groups] [--shell shell]\n"
-"        [--comment comentário] [--home dir] [--no-create-home]\n"
+"        [--comment comment] [--home dir] [--no-create-home]\n"
 "        [--allow-all-names] [--allow-bad-names]\n"
 "        [--disabled-password] [--disabled-login]\n"
 "        [--conf file] [--quiet] [--verbose] [--debug]\n"
 "        user\n"
-"    Adiciona um utilizador normal\n"
+"    Adiciona um utilizador regular\n"
 "\n"
 "adduser --system\n"
-"        [--uid id] [--group] [--ingroup grupo] [--gid id]\n"
-"        [--shell shell] [--comment comentário] [--home dir] [--no-create-"
-"home]\n"
+"        [--uid id] [--group] [--ingroup group] [--gid id]\n"
+"        [--shell shell] [--comment comment] [--home dir] [--no-create-home]\n"
 "        [--conf file] [--quiet] [--verbose] [--debug]\n"
 "        user\n"
 "   Adiciona um utilizador de sistema\n"
@@ -624,7 +579,7 @@ msgstr ""
 "        [--gid ID] [--firstgid id] [--lastgid id]\n"
 "        [--conf file] [--quiet] [--verbose] [--debug]\n"
 "        group\n"
-"   Adiciona um grupo de utilizadores\n"
+"   Adiciona um grupo de utilizador\n"
 "\n"
 "addgroup --system\n"
 "        [--gid id]\n"
@@ -632,151 +587,139 @@ msgstr ""
 "        group\n"
 "   Adiciona um grupo de sistema\n"
 "\n"
-"adduser UTILIZADOR GRUPO\n"
-"   Adiciona um utilizador existente a um grupo existente.\n"
+"adduser USER GROUP\n"
+"   Adiciona um utilizador existente a um grupo existente\n"
 
-#: ../deluser:125
+#: deluser:169
 msgid "Only root may remove a user or group from the system."
 msgstr ""
 "Apenas o utilizador root pode remover um utilizador ou grupo do sistema."
 
-#: ../deluser:158
-msgid "No options allowed after names."
-msgstr "Não são permitidas opções depois dos nomes."
-
-#: ../deluser:167
-msgid "Enter a group name to remove: "
-msgstr "Introduza um nome de grupo para remover: "
-
-#: ../deluser:169
-msgid "Enter a user name to remove: "
-msgstr "Introduza um nome de utilizador para remover: "
-
-#: ../deluser:212
-#, fuzzy
-#| msgid ""
-#| "In order to use the --remove-home, --remove-all-files, and --backup "
-#| "features,\n"
-#| "you need to install the `perl' package. To accomplish that, run\n"
-#| "apt-get install perl.\n"
+#: deluser:237
 msgid ""
 "In order to use the --remove-home, --remove-all-files, and --backup "
 "features, you need to install the `perl' package. To accomplish that, run "
 "apt-get install perl."
 msgstr ""
-"Para usar as funcionalidades --remove-home, --remove-all-files e --backup,\n"
-"precisa de instalar o pacote `perl'. Para fazer isso, execute\n"
-"apt-get install perl.\n"
+"Para usar as funcionalidades --remove-home, --remove-all-files e --backup, "
+"precisa de instalar o pacote `perl'. Para fazer isso, execute apt-get "
+"install perl."
 
-#: ../deluser:256
+#: deluser:278
 #, perl-format
 msgid "The user `%s' is not a system user. Exiting."
 msgstr "O utilizador `%s' não é um utilizador de sistema. A terminar."
 
-#: ../deluser:260
+#: deluser:282
 #, perl-format
 msgid "The user `%s' does not exist, but --system was given. Exiting."
 msgstr ""
 "O utilizador `%s' não existe, mas --system foi especificado. A terminar."
 
-#: ../deluser:272
+#: deluser:294
 msgid ""
 "WARNING: You are just about to delete the root account (uid 0). Usually this "
 "is never required as it may render the whole system unusable. If you really "
 "want this, call deluser with parameter --no-preserve-root. Stopping now "
 "without having performed any action"
 msgstr ""
+"ATENÇÃO: Você está prestes a apagar a conta do root (uid 0). Geralmente isto "
+"nunca é preciso pois pode inutilizar todo o sistema. Se você realmente quer "
+"isto, chame o deluser com o parâmetro --no-preserve-root. A parar agora sem "
+"ter executado nenhuma acção"
 
-#: ../deluser:283
+#: deluser:306
+msgid "remove_home or remove_all_files beginning"
+msgstr "remove_home ou remove_all_files a iniciar"
+
+#: deluser:307
 msgid "Looking for files to backup/remove ..."
 msgstr "A procurar ficheiros para salvaguardar/remover ..."
 
-#: ../deluser:288
+#: deluser:312
 #, perl-format
 msgid "failed to open /proc/mounts: %s"
 msgstr "falha ao abrir /proc/mounts: %s"
 
-#: ../deluser:301
+#: deluser:325
 #, perl-format
 msgid "failed to close /proc/mounts: %s"
 msgstr "falha ao fechar /proc/mounts: %s"
 
-#: ../deluser:326
+#: deluser:355
 #, perl-format
 msgid "Not backing up/removing `%s', it is a mount point."
 msgstr "A não salvaguardar/remover `%s', é um ponto de montagem."
 
-#: ../deluser:333
+#: deluser:362
 #, perl-format
 msgid "Not backing up/removing `%s', it matches %s."
 msgstr "A não salvaguardar/remover `%s', coincide com %s."
 
-#: ../deluser:347
+#: deluser:377
 #, perl-format
 msgid "Cannot handle special file %s"
 msgstr "Incapaz de lidar com o ficheiro especial %s"
 
-#: ../deluser:355
+#: deluser:386
 #, perl-format
-msgid "Backing up files to be removed to %s ..."
-msgstr "A salvaguardar ficheiros a serem removidos em %s ..."
+msgid "Backing up %d files to be removed to %s ..."
+msgstr "A salvaguardar %d ficheiros para serem removidos para %s ..."
 
-#: ../deluser:374
+#: deluser:409
 msgid "Removing files ..."
 msgstr "A remover ficheiros ..."
 
-#: ../deluser:383
+#: deluser:418
 msgid "Removing crontab ..."
 msgstr "A remover crontab ..."
 
-#: ../deluser:389
+#: deluser:425 deluser:428
 #, perl-format
 msgid "`%s' not executed. Skipping crontab removal. Package `cron' required."
 msgstr ""
 "`%s' não executado. A saltar remoção do crontab. Pacote `cron' necessário."
 
-#: ../deluser:418
+#: deluser:458
 #, perl-format
-msgid "getgrnam `%s' failed. This shouldn't happen."
-msgstr "getgrnam `%s' falhou. Isto não devia acontecer."
+msgid "getgrnam `%s' failed: %s. This shouldn't happen."
+msgstr "getgrnam `%s' falhou: %s. Isto não devia ter acontecido."
 
-#: ../deluser:424
+#: deluser:464
 #, perl-format
 msgid "The group `%s' is not a system group. Exiting."
 msgstr "O grupo `%s' não é um grupo de sistema. A terminar."
 
-#: ../deluser:428
+#: deluser:468
 #, perl-format
 msgid "The group `%s' is not empty!"
 msgstr "O grupo `%s' não está vazio!"
 
-#: ../deluser:447
-#, fuzzy, perl-format
-#| msgid "The user `%s' does not exist."
+#: deluser:487
+#, perl-format
 msgid "The user `%s' does not exist.\n"
-msgstr "O utilizador `%s' não existe."
+msgstr "O utilizador `%s' não existe.\n"
 
-#: ../deluser:451
-#, fuzzy, perl-format
-#| msgid "The group `%s' does not exist."
+#: deluser:491
+#, perl-format
 msgid "The group `%s' does not exist.\n"
-msgstr "O grupo `%s' não existe."
+msgstr "O grupo `%s' não existe.\n"
 
-#: ../deluser:455
+#: deluser:495
 msgid "You may not remove the user from their primary group."
 msgstr "Não pode remover o utilizador do seu grupo principal."
 
-#: ../deluser:473
+#: deluser:513
 #, perl-format
 msgid "The user `%s' is not a member of group `%s'."
 msgstr "O utilizador `%s' não é um membro do grupo `%s'."
 
-#: ../deluser:477
+#: deluser:517
 #, perl-format
 msgid "Removing user `%s' from group `%s' ..."
 msgstr "A remover utilizador `%s' do grupo `%s' ..."
 
-#: ../deluser:488
+#: deluser:528
 #, perl-format
 msgid ""
 "deluser version %s\n"
@@ -785,7 +728,7 @@ msgstr ""
 "deluser versão %s\n"
 "\n"
 
-#: ../deluser:489
+#: deluser:529
 msgid ""
 "Removes users and groups from the system.\n"
 "\n"
@@ -799,13 +742,13 @@ msgstr ""
 "/usr/share/doc/adduser/copyright.\n"
 "\n"
 
-#: ../deluser:509
+#: deluser:549
 msgid ""
 "deluser [--system] [--remove-home] [--remove-all-files] [--backup]\n"
 "        [--backup-to dir] [--backup-suffix str] [--conf file]\n"
 "        [--quiet] [--verbose] [--debug] user\n"
 "\n"
-"  remove a normal user from the system\n"
+"  remove a regular user from the system\n"
 "\n"
 "deluser --group [--system] [--only-if-empty] [--conf file] [--quiet]\n"
 "        [--verbose] [--debug] group\n"
@@ -817,138 +760,327 @@ msgid ""
 "  remove the user from a group\n"
 msgstr ""
 "deluser [--system] [--remove-home] [--remove-all-files] [--backup]\n"
-"        [--backup-to dir] [--backup-suffix str] [--conf ficheiro]\n"
+"        [--backup-to dir] [--backup-suffix str] [--conf file]\n"
 "        [--quiet] [--verbose] [--debug] user\n"
 "\n"
-"  remove um utilizador normal do sistema\n"
+"  remove um utilizador regular do sistema\n"
 "\n"
-"deluser --group [--system] [--only-if-empty] [--conf ficheiro] [--quiet]\n"
-"        [--verbose] [--debug] grupo\n"
-"delgroup [--system] [--only-if-empty] [--conf ficheiro] [--quiet]\n"
-"         [--verbose] [--debug] grupo\n"
+"deluser --group [--system] [--only-if-empty] [--conf file] [--quiet]\n"
+"        [--verbose] [--debug] group\n"
+"delgroup [--system] [--only-if-empty] [--conf file] [--quiet]\n"
+"         [--verbose] [--debug] group\n"
 "  remove um grupo do sistema\n"
 "\n"
-"deluser [--conf file] [--quiet] [--verbose] [--debug] utilizador grupo\n"
+"deluser [--conf file] [--quiet] [--verbose] [--debug] user group\n"
 "  remove o utilizador de um grupo\n"
 
-#. compressor recognized, not available
-#: ../deluser:547 ../deluser:557
+#: deluser:595 deluser:605
 #, perl-format
 msgid "Backup suffix %s unavailable, using gzip."
 msgstr "Sufixo de backup %s não disponível, a usar gzip."
 
-#: ../AdduserCommon.pm:77
+#: AdduserCommon.pm:170
 #, perl-format
 msgid "`%s' does not exist. Using defaults."
 msgstr "`%s' não existe. Usando valores predefinidos."
 
-#: ../AdduserCommon.pm:83
+#: AdduserCommon.pm:176
 #, perl-format
 msgid "cannot open configuration file %s: `%s'\n"
-msgstr ""
+msgstr "incapaz de abrir o ficheiro de configuração %s: `%s'\n"
 
-#: ../AdduserCommon.pm:91 ../AdduserCommon.pm:155 ../AdduserCommon.pm:168
+#: AdduserCommon.pm:186 AdduserCommon.pm:258 AdduserCommon.pm:286
 #, perl-format
 msgid "Couldn't parse `%s', line %d."
 msgstr "Não foi possível processar `%s', linha %d."
 
-#: ../AdduserCommon.pm:96
+#: AdduserCommon.pm:191
 #, perl-format
 msgid "Unknown variable `%s' at `%s', line %d."
 msgstr "Variável desconhecida `%s' em `%s', linha %d."
 
-#: ../AdduserCommon.pm:122
+#: AdduserCommon.pm:224
 #, perl-format
 msgid "Cannot read directory `%s'"
 msgstr "Incapaz de ler directório `%s'"
 
-#: ../AdduserCommon.pm:137
+#: AdduserCommon.pm:239
 #, perl-format
 msgid "`%s' does not exist."
 msgstr "`%s' não existe."
 
-#: ../AdduserCommon.pm:142
-#, fuzzy, perl-format
-#| msgid "Cannot handle special file %s"
+#: AdduserCommon.pm:244
+#, perl-format
 msgid "Cannot open pool file %s: `%s'"
-msgstr "Incapaz de lidar com o ficheiro especial %s"
+msgstr "Incapaz de abrir o ficheiro pool %s: `%s'"
 
-#: ../AdduserCommon.pm:175
+#: AdduserCommon.pm:299
 #, perl-format
 msgid "Illegal pool type `%s' reading `%s'."
 msgstr "Tipo de pool ilegal `%s' a ler `%s'."
 
-#: ../AdduserCommon.pm:179
+#: AdduserCommon.pm:303
 #, perl-format
 msgid "Duplicate name `%s' at `%s', line %d."
 msgstr "Nome duplicado `%s' em `%s', linha %d."
 
-#: ../AdduserCommon.pm:183
+#: AdduserCommon.pm:307
 #, perl-format
 msgid "Duplicate ID `%s' at `%s', line %d."
 msgstr "ID duplicado `%s' em `%s', linha %d."
 
-#: ../AdduserCommon.pm:213
+#: AdduserCommon.pm:345
+#, perl-format
+msgid ""
+"`%s' refused the given user name, but --allow-all-names is given. "
+"Continueing."
+msgstr ""
+"`%s' recusou o nome de utilizador dado, mas foi dado --allow-all-names. A "
+"continuar."
+
+#: AdduserCommon.pm:348
+#, perl-format
+msgid ""
+"`%s' refused the given user name. This is a bug in adduser. Please file a "
+"bug report."
+msgstr ""
+"`%s' recusou o nome de utilizador dado. Isto é um bug no adduser. Por favor "
+"preencha um relatório de bug."
+
+#: AdduserCommon.pm:352 AdduserCommon.pm:366
 #, perl-format
 msgid "`%s' returned error code %d. Exiting."
 msgstr "`%s' devolveu o código de erro %d. A terminar."
 
-#: ../AdduserCommon.pm:216
+#: AdduserCommon.pm:356 AdduserCommon.pm:369
 #, perl-format
 msgid "`%s' exited from signal %d. Exiting."
 msgstr "`%s' saiu pelo sinal %d. A terminar."
 
-#: ../AdduserCommon.pm:227
+#: AdduserCommon.pm:381
 #, perl-format
 msgid "`%s' failed to execute. %s. Continuing."
 msgstr "`%s' falhou ao executar. %s. A continuar."
 
-#: ../AdduserCommon.pm:229
+#: AdduserCommon.pm:383
 #, perl-format
 msgid "`%s' killed by signal %d. Continuing."
 msgstr "`%s' matado pelo sinal %d. A continuar."
 
-#: ../AdduserCommon.pm:231
+#: AdduserCommon.pm:385
 #, perl-format
 msgid "`%s' failed with status %d. Continuing."
 msgstr "`%s' falhou com estado %d. A continuar."
 
-#: ../AdduserCommon.pm:270
+#: AdduserCommon.pm:427
 #, perl-format
 msgid "Could not find program named `%s' in $PATH."
 msgstr "Não foi possível encontrar o programa chamado `%s' na $PATH."
 
-#: ../AdduserCommon.pm:343
+#: AdduserCommon.pm:504
 #, perl-format
 msgid "could not open lock file %s!"
-msgstr ""
+msgstr "incapaz de abrir ficheiro lock %s!"
 
-#: ../AdduserCommon.pm:349
+#: AdduserCommon.pm:510
 msgid "Could not obtain exclusive lock, please try again shortly!"
 msgstr "Incapaz de obter tranca exclusiva, por favor tente de novo brevemente!"
 
-#: ../AdduserCommon.pm:352
+#: AdduserCommon.pm:513
 msgid "Waiting for lock to become available..."
 msgstr "A aguardar que a tranca esteja disponível..."
 
-#: ../AdduserCommon.pm:359
+#: AdduserCommon.pm:520
 #, perl-format
 msgid "could not seek - %s!"
-msgstr ""
+msgstr "incapaz de procurar - %s!"
 
-#: ../AdduserCommon.pm:368
+#: AdduserCommon.pm:529
 msgid "could not find lock file!"
-msgstr ""
+msgstr "incapaz de encontrar o ficheiro lock!"
 
-#: ../AdduserCommon.pm:373
+#: AdduserCommon.pm:534
 #, perl-format
 msgid "could not unlock file %s: %s"
-msgstr ""
+msgstr "incapaz de desbloquear o ficheiro %s: %s"
 
-#: ../AdduserCommon.pm:378
+#: AdduserCommon.pm:539
 #, perl-format
 msgid "could not close lock file %s: %s"
-msgstr ""
+msgstr "incapaz de fechar o ficheiro lock %s: %s"
+
+#: AdduserLogging.pm:162
+#, perl-format
+msgid "logging to syslog failed: command line %s returned error: %s\n"
+msgstr "registo no syslog falhou: linha de comandos %s retornou erro: %s\n"
+
+#, perl-format
+#~ msgid "Could not find program named `%s' in $PATH.\n"
+#~ msgstr "Incapaz de encontrar programa chamado `%s' em $PATH.\n"
+
+#, perl-format
+#~ msgid "The group `%s' already exists as a system group. Exiting."
+#~ msgstr "O grupo `%s' já existe como um grupo de sistema. A terminar."
+
+#~ msgid "Internal error"
+#~ msgstr "Erro interno"
+
+#, perl-format
+#~ msgid "Not creating home directory `%s'."
+#~ msgstr "A não criar o directório home `%s'."
+
+#, perl-format
+#~ msgid "The UID %d is already in use."
+#~ msgstr "O UID %d já está a ser usado."
+
+#, perl-format
+#~ msgid "The GID %d does not exist."
+#~ msgstr "O GID %d não existe."
+
+#~| msgid ""
+#~| "To avoid ambiguity with numerical UIDs, usernames which\n"
+#~| "            consist of only digits are not allowed.\n"
+#~ msgid ""
+#~ "To avoid ambiguity with numerical UIDs, usernames which\n"
+#~ "            consist of only digits are not allowed."
+#~ msgstr ""
+#~ "Para evitar ambiguidade com os UIDs numéricos, os nomes de utilizador "
+#~ "que\n"
+#~ "            consistem de apenas dígitos não são permitidos."
+
+#~| msgid ""
+#~| "Usernames must be no more than 32 bytes in length;\n"
+#~| "            note that if you are using Unicode characters, the "
+#~| "character\n"
+#~| "            limit will be less than 32.\n"
+#~ msgid ""
+#~ "Usernames must be no more than 32 bytes in length;\n"
+#~ "            note that if you are using Unicode characters, the character\n"
+#~ "            limit will be less than 32."
+#~ msgstr ""
+#~ "Nomes de utilizador não podem ter mais de 32 bytes de comprimento;\n"
+#~ "            note que se estiver a usar caracteres Unicode, o limite de\n"
+#~ "            caracteres será menor que 32."
+
+#~ msgid ""
+#~ "adduser [--uid id] [--firstuid id] [--lastuid id]\n"
+#~ "        [--gid id] [--firstgid id] [--lastgid id] [--ingroup group]\n"
+#~ "        [--add-extra-groups] [--shell shell]\n"
+#~ "        [--comment comment] [--home dir] [--no-create-home]\n"
+#~ "        [--allow-all-names] [--allow-bad-names]\n"
+#~ "        [--disabled-password] [--disabled-login]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        user\n"
+#~ "    Add a normal user\n"
+#~ "\n"
+#~ "adduser --system\n"
+#~ "        [--uid id] [--group] [--ingroup group] [--gid id]\n"
+#~ "        [--shell shell] [--comment comment] [--home dir] [--no-create-"
+#~ "home]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        user\n"
+#~ "   Add a system user\n"
+#~ "\n"
+#~ "adduser --group\n"
+#~ "        [--gid ID] [--firstgid id] [--lastgid id]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        group\n"
+#~ "addgroup\n"
+#~ "        [--gid ID] [--firstgid id] [--lastgid id]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        group\n"
+#~ "   Add a user group\n"
+#~ "\n"
+#~ "addgroup --system\n"
+#~ "        [--gid id]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        group\n"
+#~ "   Add a system group\n"
+#~ "\n"
+#~ "adduser USER GROUP\n"
+#~ "   Add an existing user to an existing group\n"
+#~ msgstr ""
+#~ "adduser [--uid id] [--firstuid id] [--lastuid id]\n"
+#~ "        [--gid id] [--firstgid id] [--lastgid id] [--ingroup grupo]\n"
+#~ "        [--add-extra-groups] [--shell shell]\n"
+#~ "        [--comment comentário] [--home dir] [--no-create-home]\n"
+#~ "        [--allow-all-names] [--allow-bad-names]\n"
+#~ "        [--disabled-password] [--disabled-login]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        user\n"
+#~ "    Adiciona um utilizador normal\n"
+#~ "\n"
+#~ "adduser --system\n"
+#~ "        [--uid id] [--group] [--ingroup grupo] [--gid id]\n"
+#~ "        [--shell shell] [--comment comentário] [--home dir] [--no-create-"
+#~ "home]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        user\n"
+#~ "   Adiciona um utilizador de sistema\n"
+#~ "\n"
+#~ "adduser --group\n"
+#~ "        [--gid ID] [--firstgid id] [--lastgid id]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        group\n"
+#~ "addgroup\n"
+#~ "        [--gid ID] [--firstgid id] [--lastgid id]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        group\n"
+#~ "   Adiciona um grupo de utilizadores\n"
+#~ "\n"
+#~ "addgroup --system\n"
+#~ "        [--gid id]\n"
+#~ "        [--conf file] [--quiet] [--verbose] [--debug]\n"
+#~ "        group\n"
+#~ "   Adiciona um grupo de sistema\n"
+#~ "\n"
+#~ "adduser UTILIZADOR GRUPO\n"
+#~ "   Adiciona um utilizador existente a um grupo existente.\n"
+
+#~ msgid "Enter a group name to remove: "
+#~ msgstr "Introduza um nome de grupo para remover: "
+
+#~ msgid "Enter a user name to remove: "
+#~ msgstr "Introduza um nome de utilizador para remover: "
+
+#, perl-format
+#~ msgid "Backing up files to be removed to %s ..."
+#~ msgstr "A salvaguardar ficheiros a serem removidos em %s ..."
+
+#, perl-format
+#~ msgid "getgrnam `%s' failed. This shouldn't happen."
+#~ msgstr "getgrnam `%s' falhou. Isto não devia acontecer."
+
+#~ msgid ""
+#~ "deluser [--system] [--remove-home] [--remove-all-files] [--backup]\n"
+#~ "        [--backup-to dir] [--backup-suffix str] [--conf file]\n"
+#~ "        [--quiet] [--verbose] [--debug] user\n"
+#~ "\n"
+#~ "  remove a normal user from the system\n"
+#~ "\n"
+#~ "deluser --group [--system] [--only-if-empty] [--conf file] [--quiet]\n"
+#~ "        [--verbose] [--debug] group\n"
+#~ "delgroup [--system] [--only-if-empty] [--conf file] [--quiet]\n"
+#~ "         [--verbose] [--debug] group\n"
+#~ "  remove a group from the system\n"
+#~ "\n"
+#~ "deluser [--conf file] [--quiet] [--verbose] [--debug] user group\n"
+#~ "  remove the user from a group\n"
+#~ msgstr ""
+#~ "deluser [--system] [--remove-home] [--remove-all-files] [--backup]\n"
+#~ "        [--backup-to dir] [--backup-suffix str] [--conf ficheiro]\n"
+#~ "        [--quiet] [--verbose] [--debug] user\n"
+#~ "\n"
+#~ "  remove um utilizador normal do sistema\n"
+#~ "\n"
+#~ "deluser --group [--system] [--only-if-empty] [--conf ficheiro] [--quiet]\n"
+#~ "        [--verbose] [--debug] grupo\n"
+#~ "delgroup [--system] [--only-if-empty] [--conf ficheiro] [--quiet]\n"
+#~ "         [--verbose] [--debug] grupo\n"
+#~ "  remove um grupo do sistema\n"
+#~ "\n"
+#~ "deluser [--conf file] [--quiet] [--verbose] [--debug] utilizador grupo\n"
+#~ "  remove o utilizador de um grupo\n"
 
 #~ msgid "Done."
 #~ msgstr "Concluído."

@@ -13,7 +13,7 @@ my $test_user="foocrypt";
 
 assert_user_does_not_exist($test_user);
 
-assert_command_success('/usr/sbin/adduser', '--encrypt-home', $test_user);
+assert_command_success('/usr/sbin/adduser', '--encrypt-home', '--disabled-password', '--comment', '""', $test_user);
 
 assert_user_exists($test_user);
 assert_group_exists($test_user);

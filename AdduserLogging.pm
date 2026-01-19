@@ -1,13 +1,12 @@
-package Debian::AdduserLogging 3.136;
-use 5.32.0;
-use strict;
-use warnings;
+package Debian::AdduserLogging 3.139;
+use 5.36.0;
+use utf8;
 
 # Adduser logging Subroutines
 #
 # Subroutines shared by the "adduser" and "deluser" utilities.
 #
-# Copyright (C) 2023 Marc Haber <mh+debian-packages@zugschlus.de>
+# Copyright (C) 2024-2025 Marc Haber <mh+debian-packages@zugschlus.de>
 #
 # License: GPL-2+
 
@@ -16,20 +15,22 @@ use parent qw(Exporter);
 use vars qw(@EXPORT $VAR1);
 
 sub progname {
-    (my $blubb = $0) =~ s|(.*/)?(.*)|$2|;
-    return ($blubb);
+    $0 =~ m|(.*/)?(.*)|;
+    return ($2);
 }
 
 BEGIN {
     local $ENV{PERL_DL_NONLAZY}=1;
-    # we need to use eval expression form here, perl cookbook 12.2.3
-    eval " use Locale::gettext; "; ## no critic
+    eval {
+        require Locale::gettext;
+        Locale::gettext->import(qw(gettext textdomain LC_MESSAGES));
+    };
     if ($@) {
         *gettext = sub { shift };
         *textdomain = sub { "" };
         *LC_MESSAGES = sub { 5 };
     } else {
-        textdomain(progname());
+        Locale::gettext::textdomain("adduser");
     }
 }
 
@@ -48,8 +49,10 @@ BEGIN {
 
 my $stderrmsglevel="error";
 my $stdoutmsglevel="error";
-my $syslogmsglevel="info";;
+my $logmsglevel="info";;
 my $loggerparms="";
+my $has_sys_admin;
+my $logger_id_option;
 my $logtrace=$ENV{"ADDUSER_LOGTRACE"};
 
 sub gtx {
@@ -64,6 +67,7 @@ sub mtx {
 }
 
 sub numeric_msglevel {
+    # map from symbolic value to numerical order
     my ($msglevel) = @_;
     # error values from Log4perl::Level
     my %map = (
@@ -87,7 +91,8 @@ sub numeric_msglevel {
     }
 };
 
-sub syslog_msglevel {
+sub logmsglevel {
+    # map log message level from symbolic value to string
     my ($msglevel) = @_;
     my %map = (
         logtrace => "debug",
@@ -103,9 +108,26 @@ sub syslog_msglevel {
         return $map{$msglevel};
     } else {
         # this shuld be croak(), but we'd need perl-modules for that
-        die("undefined msglevel: $msglevel handed to syslog_msglevel");
+        die("undefined msglevel: $msglevel handed to logmsglevel");
     }
 };
+
+sub check_sys_admin {
+    # this checks for SYS_ADMIN privilege, see #1074567
+    return $has_sys_admin if defined $has_sys_admin;
+    open my $fh, '<', '/proc/self/status' or return 0;
+
+    while (my $line = <$fh>) {
+        if ($line =~ /^CapEff:\s+[0-9a-fA-F]{10}([0-9a-fA-F]+)/) {
+            my $cap_eff = hex($1);
+            # Check if the CAP_SYS_ADMIN bit (21st bit) is set
+            $has_sys_admin = $cap_eff & (1 << 21);
+            last;
+        }
+    }
+    close $fh;
+    return $has_sys_admin;
+}
 
 sub log_to_syslog {
     # use a pipe or system to logger, which is in bsdutils and thus essential
@@ -113,21 +135,37 @@ sub log_to_syslog {
     # make logger parameters configurable (--udp, --journald, for example)
     my ($prio, $data) = @_;
     my $facility = 'user';
-    # $$ would be $PID of we had English.pm
+    if( ! defined $logger_id_option ) {
+        # $$ would be $PID of we had English.pm
+        $logger_id_option="--id=". $$;
+        $logger_id_option="" if ! check_sys_admin;
+    }
+    $facility =~ /([a-zA-Z0-9]*)/;
+    my $utfacility = $1;
+    $prio =~ /([a-zA-Z0-9]*)/;
+    my $utprio = $1;
+    $loggerparms =~ /([-\sa-zA-Z0-9]*)/;
+    my $utloggerparms = $1;
+    my $utdata="";
+    # note that the two regexps are differnt in [^ and [
+    $data =~ s/[^-`'\s()\]\[{}?*+#\.:,;!"$%&\/=a-zA-Z0-9]/_/g;
+    if ($data =~ /^([-`'\s()\]\[{}?*+#\.:,;!"$%&\/=a-zA-Z0-9]+)$/) {
+        $utdata = $1;
+    }
     my @command= ("logger",
-        "--id=". $$,
+        $logger_id_option,
         "--tag=". progname(),
-        "--priority=". $facility.".".$prio,
-        $loggerparms, "--",
-        $data);
+        "--priority=". $utfacility.".".$utprio,
+        $utloggerparms, "--",
+        $utdata);
     system(@command) == 0
         or printf STDERR ( gtx("logging to syslog failed: command line %s returned error: %s\n"), join(' ', @command), $?);
 }
 
 sub logtrace {
-    my (@data ) = @_;
+    my ($fmt, @data ) = @_;
 
-    my $outstring = sprintf(shift(@data),@data);
+    my $outstring = sprintf($fmt, @data);
     if ($logtrace) {
         printf STDOUT ( "logtrace: %s\n", $outstring );
         log_to_syslog( "debug", "logtrace: ". $outstring. "\n" );
@@ -137,7 +175,7 @@ sub logtrace {
         } elsif ( $stdoutmsglevel eq "logtrace" ) {
             printf STDOUT ( "logtrace: ". $outstring. "\n" );
         }
-        if ( $syslogmsglevel eq "logtrace" ) {
+        if ( $logmsglevel eq "logtrace" ) {
             log_to_syslog( "debug", "logtrace: ". $outstring );
         }
     }
@@ -147,6 +185,8 @@ sub logf {
     my ($msglevel, @data ) = @_;
     my $outstring;
     my $loutstring;
+    # outstring is what we log to syslog
+    # loutstring (language outstring) is what we print to the console
     if ( scalar(@data) == 1 ) {
         logtrace("single element data");
         $outstring = join(" ", @data);
@@ -154,19 +194,22 @@ sub logf {
     } else {
         my $fmt=shift(@data),
         my @dta= map( $_ // "(undef)", @data );
-        logtrace("multiple element data: format %s, data %s", $fmt, join("-", @dta));
+        my $outfmt = $fmt;
+        chomp($outfmt);
+        logtrace("multiple element data: format %s, data %s", $outfmt, join("-", @dta));
         $outstring = sprintf( $fmt, @dta );
         $loutstring = sprintf( gettext($fmt), @dta );
     }
     logtrace("outstring %s", $outstring);
     logtrace("loutstring %s", $loutstring);
+    logtrace("msglevel %s (%d), stdoutmsglevel %s (%d), stderrmsglevel %s (%d), logmsglevel %s (%d)", $msglevel, numeric_msglevel($msglevel), $stdoutmsglevel, numeric_msglevel($stdoutmsglevel), $stderrmsglevel, numeric_msglevel($stderrmsglevel), $logmsglevel, numeric_msglevel($logmsglevel));
     if ( numeric_msglevel($msglevel) >= numeric_msglevel($stderrmsglevel) ) {
         printf STDERR ( "%s: %s\n", $msglevel, $loutstring );
     } elsif ( numeric_msglevel($msglevel) >= numeric_msglevel($stdoutmsglevel) ) {
         printf STDOUT ( "%s: %s\n", $msglevel, $loutstring );
     }
-    if ( numeric_msglevel($msglevel) >= numeric_msglevel($syslogmsglevel) ) {
-        log_to_syslog( syslog_msglevel($msglevel), $outstring );
+    if ( numeric_msglevel($msglevel) >= numeric_msglevel($logmsglevel) ) {
+        log_to_syslog( logmsglevel($msglevel), $outstring );
     }
 };
 
@@ -201,7 +244,8 @@ sub log_fatal {
 }
 
 sub set_msglevel {
-    ($stderrmsglevel, $stdoutmsglevel, $syslogmsglevel) = @_;
+    ($stderrmsglevel, $stdoutmsglevel, $logmsglevel) = @_;
+    logtrace("set_msglevel %s (%d) %s (%d) %s (%d)", $stdoutmsglevel, numeric_msglevel($stdoutmsglevel), $stderrmsglevel, numeric_msglevel($stderrmsglevel), $logmsglevel, numeric_msglevel($logmsglevel));
 }
 
 sub set_loggerparms {

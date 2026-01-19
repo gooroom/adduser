@@ -1,3 +1,14 @@
+adduser (3.138) unstable; urgency=medium
+
+  Some dysfunctionalities in adduser's logging have been fixed, so the
+  new logging code is now kind of working as intended and advertised.
+  Some of the message levels have been adapted, so adduser --system should
+  now be completely silent if everything is fine. If adduser --systems
+  still prints things that are not necessary during flawless operation,
+  this is a bug. Please report it.
+
+ -- Marc Haber <mh+debian-packages@zugschlus.de>  Tue, 29 Oct 2024 20:14:43 +0100
+
 adduser (3.135) experimental; urgency=medium
 
   adduser's logging code has been completely replaced. In the new
@@ -87,7 +98,7 @@ adduser (3.123) unstable; urgency=medium
   for SYS_DIR_MODE is still 0755.
 
   Note that the default for DIR_MODE is a change from historical defaults,
-  which were more permissive for normal user home directories.
+  which were more permissive for regular user home directories.
   Adjustments may need to be made for setups like public_html
   web content, or in-homedir mail configurations.
 
