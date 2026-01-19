@@ -1,3 +1,10 @@
+adduser (3.152ubuntu1+grm5~alpha1) gooroom-5.0-unstable; urgency=medium
+
+  * local package: Rebase for Gooroom 5.0 (Debian Trixie)
+  * Import Ubuntu 3.152ubuntu1 as upstream
+
+ -- Gooroom <gooroom@gooroom.kr>  Mon, 20 Jan 2026 00:10:00 +0900
+
 adduser (3.152ubuntu1) questing; urgency=medium
 
   * Merge with Debian unstable (LP: #2111568).
